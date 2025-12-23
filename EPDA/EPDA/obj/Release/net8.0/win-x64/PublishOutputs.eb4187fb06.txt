@@ -1,0 +1,2 @@
+C:\Users\P-MAC\Documents\Universitetas\Magistras\MagistroRengimas\Prototipas\dotnet\EPDA\EPDA\bin\Release\net8.0\win-x64\publish\EPDA.pdb
+C:\Users\P-MAC\Documents\Universitetas\Magistras\MagistroRengimas\Prototipas\dotnet\EPDA\EPDA\bin\Release\net8.0\win-x64\publish\EPDA.exe

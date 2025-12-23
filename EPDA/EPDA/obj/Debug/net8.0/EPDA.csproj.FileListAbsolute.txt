@@ -1,0 +1,14 @@
+C:\Users\P-MAC\Documents\Universitetas\Magistras\MagistroRengimas\Prototipas\dotnet\EPDA\EPDA\bin\Debug\net8.0\EPDA.exe
+C:\Users\P-MAC\Documents\Universitetas\Magistras\MagistroRengimas\Prototipas\dotnet\EPDA\EPDA\bin\Debug\net8.0\EPDA.deps.json
+C:\Users\P-MAC\Documents\Universitetas\Magistras\MagistroRengimas\Prototipas\dotnet\EPDA\EPDA\bin\Debug\net8.0\EPDA.runtimeconfig.json
+C:\Users\P-MAC\Documents\Universitetas\Magistras\MagistroRengimas\Prototipas\dotnet\EPDA\EPDA\bin\Debug\net8.0\EPDA.dll
+C:\Users\P-MAC\Documents\Universitetas\Magistras\MagistroRengimas\Prototipas\dotnet\EPDA\EPDA\bin\Debug\net8.0\EPDA.pdb
+C:\Users\P-MAC\Documents\Universitetas\Magistras\MagistroRengimas\Prototipas\dotnet\EPDA\EPDA\obj\Debug\net8.0\EPDA.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\P-MAC\Documents\Universitetas\Magistras\MagistroRengimas\Prototipas\dotnet\EPDA\EPDA\obj\Debug\net8.0\EPDA.AssemblyInfoInputs.cache
+C:\Users\P-MAC\Documents\Universitetas\Magistras\MagistroRengimas\Prototipas\dotnet\EPDA\EPDA\obj\Debug\net8.0\EPDA.AssemblyInfo.cs
+C:\Users\P-MAC\Documents\Universitetas\Magistras\MagistroRengimas\Prototipas\dotnet\EPDA\EPDA\obj\Debug\net8.0\EPDA.csproj.CoreCompileInputs.cache
+C:\Users\P-MAC\Documents\Universitetas\Magistras\MagistroRengimas\Prototipas\dotnet\EPDA\EPDA\obj\Debug\net8.0\EPDA.dll
+C:\Users\P-MAC\Documents\Universitetas\Magistras\MagistroRengimas\Prototipas\dotnet\EPDA\EPDA\obj\Debug\net8.0\refint\EPDA.dll
+C:\Users\P-MAC\Documents\Universitetas\Magistras\MagistroRengimas\Prototipas\dotnet\EPDA\EPDA\obj\Debug\net8.0\EPDA.pdb
+C:\Users\P-MAC\Documents\Universitetas\Magistras\MagistroRengimas\Prototipas\dotnet\EPDA\EPDA\obj\Debug\net8.0\EPDA.genruntimeconfig.cache
+C:\Users\P-MAC\Documents\Universitetas\Magistras\MagistroRengimas\Prototipas\dotnet\EPDA\EPDA\obj\Debug\net8.0\ref\EPDA.dll

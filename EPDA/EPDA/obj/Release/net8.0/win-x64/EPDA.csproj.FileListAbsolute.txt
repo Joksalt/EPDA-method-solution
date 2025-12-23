@@ -1,0 +1,14 @@
+C:\Users\P-MAC\Documents\Universitetas\Magistras\MagistroRengimas\Prototipas\dotnet\EPDA\EPDA\bin\Release\net8.0\win-x64\EPDA.exe
+C:\Users\P-MAC\Documents\Universitetas\Magistras\MagistroRengimas\Prototipas\dotnet\EPDA\EPDA\bin\Release\net8.0\win-x64\EPDA.deps.json
+C:\Users\P-MAC\Documents\Universitetas\Magistras\MagistroRengimas\Prototipas\dotnet\EPDA\EPDA\bin\Release\net8.0\win-x64\EPDA.runtimeconfig.json
+C:\Users\P-MAC\Documents\Universitetas\Magistras\MagistroRengimas\Prototipas\dotnet\EPDA\EPDA\bin\Release\net8.0\win-x64\EPDA.dll
+C:\Users\P-MAC\Documents\Universitetas\Magistras\MagistroRengimas\Prototipas\dotnet\EPDA\EPDA\bin\Release\net8.0\win-x64\EPDA.pdb
+C:\Users\P-MAC\Documents\Universitetas\Magistras\MagistroRengimas\Prototipas\dotnet\EPDA\EPDA\obj\Release\net8.0\win-x64\EPDA.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\P-MAC\Documents\Universitetas\Magistras\MagistroRengimas\Prototipas\dotnet\EPDA\EPDA\obj\Release\net8.0\win-x64\EPDA.AssemblyInfoInputs.cache
+C:\Users\P-MAC\Documents\Universitetas\Magistras\MagistroRengimas\Prototipas\dotnet\EPDA\EPDA\obj\Release\net8.0\win-x64\EPDA.AssemblyInfo.cs
+C:\Users\P-MAC\Documents\Universitetas\Magistras\MagistroRengimas\Prototipas\dotnet\EPDA\EPDA\obj\Release\net8.0\win-x64\EPDA.csproj.CoreCompileInputs.cache
+C:\Users\P-MAC\Documents\Universitetas\Magistras\MagistroRengimas\Prototipas\dotnet\EPDA\EPDA\obj\Release\net8.0\win-x64\EPDA.dll
+C:\Users\P-MAC\Documents\Universitetas\Magistras\MagistroRengimas\Prototipas\dotnet\EPDA\EPDA\obj\Release\net8.0\win-x64\refint\EPDA.dll
+C:\Users\P-MAC\Documents\Universitetas\Magistras\MagistroRengimas\Prototipas\dotnet\EPDA\EPDA\obj\Release\net8.0\win-x64\EPDA.pdb
+C:\Users\P-MAC\Documents\Universitetas\Magistras\MagistroRengimas\Prototipas\dotnet\EPDA\EPDA\obj\Release\net8.0\win-x64\EPDA.genruntimeconfig.cache
+C:\Users\P-MAC\Documents\Universitetas\Magistras\MagistroRengimas\Prototipas\dotnet\EPDA\EPDA\obj\Release\net8.0\win-x64\ref\EPDA.dll
